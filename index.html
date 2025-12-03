@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZSOO KIM PORTFOLIO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        .card{
+            transition: transform 0.2s;
+            border-radius: 10px;
+        }
+        .card:hover{
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img,.card video {
+            border-radius: 10px;
+        }
+
+        p{
+            text-align: center;
+        }
+
+        .profpic{
+            border-radius: 200px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+            width: 300px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-4 col-12 mx-auto">
+                <img src="zsookimpic.jpg" alt="profpic" class="profpic m-4">
+            </div>
+            <div class="col-md-8 col-12">
+                <h1 class="m-3">ZSOO KIM</h1> <br>
+                <p class="text-start m-3">I have created and directed 2D/3D motion graphic content across the broadcasting, IT, and entertainment industries. I specialize in telling stories through animated graphics that convey emotion and flow, and have worked not only on hands-on production but also on external collaboration and art direction.</p>
+                <p class="text-start m-3">Currently, I’m working as a design mentor at the Apple Developer Academy, where I support learners in UI/UX design and spatial content design based on visionOS.</p>
+            </div>
+        </div>
+        <div class="row">
+            <!-- GALERI -->
+            <h2 class="display-3">Gallery</h2>
+            <div class="col-md-4 col-sm-6 col-12 mt-4 d-flex align-items-stretch">
+                <div class="card">
+                    <img src="zsookim1.png" class="card-img-top" alt="zsookim1" >
+                    <div class="card-body">
+                        <p class="card-text">Bighit IP Graphic Lyrics Teaser</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6 col-12 mt-4 d-flex align-items-stretch">
+                <div class="card">
+                    <video autoplay muted loop>
+                        <source src="zsookimvid1.mp4" type="video/mp4">
+                    </video>
+                    <div class="card-body">
+                        <p class="card-text">BTS PTD THE CITY - LAS VEGAS Official Trailer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6 col-12 mt-4 d-flex align-items-stretch">
+                <div class="card">
+                    <img src="zsookim2.png" class="card-img-top" alt="zsookim2" >
+                    <div class="card-body">
+                        <p class="card-text">Bighit IP Graphic Lyrics Teaser</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6 col-12 mt-4 d-flex align-items-stretch">
+                <div class="card">
+                    <video autoplay muted loop>
+                        <source src="zsookimvid2.mp4" type="video/mp4">
+                    </video>
+                    <div class="card-body">
+                        <p class="card-text">BTS POP-UP : MAP OF THE SOUL Official Trailer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6 col-12 mt-4 d-flex align-items-stretch">
+                <div class="card">
+                    <img src="zsookim3.png" class="card-img-top" alt="zsookim3" >
+                    <div class="card-body">
+                        <p class="card-text">Bighit IP Graphic Lyrics Teaser</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6 col-12 mt-4 d-flex align-items-stretch">
+                <div class="card">
+                    <video autoplay muted loop>
+                        <source src="zsookimvid3.mp4" type="video/mp4">
+                    </video>
+                    <div class="card-body">
+                        <p class="card-text">BTS POP-UP : HOUSE OF BTS Official Trailer</p>
+                    </div>
+                </div>
+            </div>
+        </div> <br>
+        <div class="row">
+            <!-- kontak -->
+            <h1 class="display-3">Contact me</h1>
+            <div class="col-md-6 col-12">
+                <form id="contactForm">
+                    <div> 
+                        <input type="email" class="form-control mb-3" placeholder="Email" id="email">
+                        <small class="text-danger d-block mb-3" id="emailError"></small>
+
+                        <input type="text" class="form-control mb-3" placeholder="Your Name" id="name">
+                        <small class="text-danger d-block mb-3" id="nameError"></small>
+
+                        <textarea class="form-control mb-3" placeholder="Your Message" id="message"></textarea>
+                        <small class="text-danger d-block mb-3" id="messageError"></small>
+
+                        <input class="form-check-input" type="checkbox" value="checked" id="flexCheckDefault">
+                        <label class="form-check-label mb-3" for="flexCheckDefault" id="notify">
+                            Notify my email
+                        </label>
+                    </div> 
+                    <button type="submit" class="btn btn-primary mb-3">Send</button>
+                    <p id="successMessage" class="mt-2"></p>
+                </form>
+            </div>
+
+            <div class="col-md-6 col-12 px-3">
+                <p class="text-start">Instagram: <a href="https://www.instagram.com/zs0_0.works?igsh=a29teno5b3VtNDR5" class="text-decoration-none">@zs0_0.works</a></p>
+                <p class="text-start">Linked In: <a href="https://www.linkedin.com/in/zsoo/?originalSubdomain=kr" class="text-decoration-none">jisoo K.</a></p> 
+                <p class="text-start">Email: <a href="https://whereisbori@gmail.com/" class="text-decoration-none">https://whereisbori@gmail.com</a></p> 
+                <p class="text-start">Behance: <a href="https://www.behance.net/z_soo" class="text-decoration-none">z_soo</a></p>
+                <p class="text-start">Vimeo: <a href="https://vimeo.com/zsoo" class="text-decoration-none">zsoo</a></p>
+                <p class="text-start">Seoul, Korea</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script>
+        const form = document.getElementById("contactForm");
+        const email = document.getElementById("email");
+        const name = document.getElementById("name");
+        const message = document.getElementById("message");
+
+        const emailError = document.getElementById("emailError");
+        const nameError = document.getElementById("nameError");
+        const messageError = document.getElementById("messageError");
+
+        const successMessage = document.getElementById("successMessage");
+
+        form.addEventListener("submit", function(e){
+            e.preventDefault();
+            let isValid = true;
+
+            emailError.textContent = "";
+            nameError.textContent = "";
+            messageError.textContent = "";
+            successMessage.textContent = "";
+
+            email.style.borderColor = "";
+            name.style.borderColor = "";
+            message.style.borderColor = "";
+
+            if(email.value.trim() === ""){
+                emailError.textContent = "Email wajib diisi";
+                email.style.borderColor = "red";
+                isValid = false;
+            }
+
+            if(name.value.trim() === ""){
+                nameError.textContent = "Nama wajib diisi";
+                name.style.borderColor = "red";
+                isValid = false;
+            }
+
+            if(message.value.trim() === ""){
+                messageError.textContent = "Pesan tidak boleh kosong";
+                message.style.borderColor = "red";
+                isValid = false;
+            }
+
+            if(isValid){
+                successMessage.textContent = "Pesan berhasil dikirim!";
+                successMessage.style.color = "green";
+                form.reset();
+            }
+        });
+    </script>
+</body>
+</html>
